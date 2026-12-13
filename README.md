@@ -49,11 +49,11 @@ to India's technological progress.
 
 ### Programming Languages
 
-[![Skills](https://skillicons.dev/icons?i=cpp,python,js,ts,bash)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=cpp,python,bash)](https://skillicons.dev)
 
 ### Full-Stack Development
 
-[![Skills](https://skillicons.dev/icons?i=mongodb,express,nodejs,react,tailwind,css,html)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=js,tsmongodb,express,nodejs,react,tailwind,css,html)](https://skillicons.dev)
 
 ### Machine Learning & Deep Learning
 
