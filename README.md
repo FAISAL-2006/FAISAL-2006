@@ -53,7 +53,7 @@ to India's technological progress.
 
 ### Full-Stack Development
 
-[![Skills](https://skillicons.dev/icons?i=js,tsmongodb,express,nodejs,react,tailwind,css,html)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=js,ts,mongodb,express,nodejs,react,tailwind,css,html)](https://skillicons.dev)
 
 ### Machine Learning & Deep Learning
 
