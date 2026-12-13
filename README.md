@@ -13,7 +13,7 @@
 ---
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=B.Tech+CSE+ (2024-2028";Research+%26+Innovation;Building+Technology+That+Matters" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=B.Tech+CSE+ (2024-2028);Research+%26+Innovation;Building+Technology+That+Matters" alt="Typing SVG" />
   </a>
 </p>
 
