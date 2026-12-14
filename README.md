@@ -63,7 +63,7 @@ to India's technological progress.
 
 ### DevOps & Cloud (Actively learning)
 
-[![Skills](https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,githubactions,linux)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,git,github,githubactions,linux)](https://skillicons.dev)
 
 ### Development Tools
 
